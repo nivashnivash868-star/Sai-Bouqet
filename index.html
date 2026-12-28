@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sai Bouquet — The Signature Collection</title>
+<meta name="description" content="Explore six floral arrangements, from blush peonies to sunflowers. Save your favourites and learn how to care for each bouquet.">
+<link rel="preload" href="petals.webp" as="image"><link rel="icon" href="flower.svg"><link rel="preload" href="0.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true"><defs>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 4.9a5.6 5.6 0 0 0-8 0l-.8.9-.9-.9a5.6 5.6 0 0 0-8 8L12 21.4l8.8-8.5a5.6 5.6 0 0 0 0-8Z"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="sprig" viewBox="0 0 44 26"><path d="M1 23Q18 10 41 5M8 18Q7 9 20 4Q18 11 8 18ZM18 13Q26 4 36 3Q32 9 18 13ZM12 16Q22 23 32 16Q21 15 12 16ZM25 10Q35 15 42 10Q34 8 25 10Z"/></symbol>
+</defs></svg>
+<main id="stage" aria-label="Signature bouquets">
+<div class="haze"></div>
+<div id="petals" aria-hidden="true"></div>
+<header>
+<button class="brand" data-go="0"><img src="flower.svg" alt="">Sai Bouquet</button>
+<nav><button class="home" data-go="0">Home</button><button data-open="collection">Collection</button><button data-open="care">Flower care</button></nav>
+<button class="favs" data-open="favourites" aria-label="View favourites"><svg><use href="#heart"/></svg><span>Favourites</span><b id="count" hidden></b></button>
+<button class="menu circle" data-open="menu" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M2 8H22M2 16H22"/></svg></button>
+</header>
+<div id="show">
+<div class="visual"><div class="shadow"></div><div id="flowers"></div></div>
+<canvas id="burst" aria-hidden="true" hidden></canvas><div class="words">
+<div class="kicker"><svg viewBox="0 0 44 26"><use href="#sprig"/></svg>Signature collection</div>
+<div class="copy" aria-live="polite" aria-atomic="true"><h1>Blush <em>Romance</em></h1><p id="desc">Pink garden roses and ruffled peonies, gathered in layers of blush paper and satin.</p></div>
+<div class="actions"><strong class="price">₹250</strong><button class="primary" data-open="detail">View bouquet</button><button class="save circle" aria-label="Add to favourites" aria-pressed="false"><svg><use href="#heart"/></svg></button></div>
+</div>
+</div>
+<footer>
+<div class="steps"><button class="circle prev" aria-label="Previous bouquet"><svg><use href="#chev"/></svg></button><button class="circle next" aria-label="Next bouquet"><svg><use href="#chev"/></svg></button>
+<div class="progress"><span id="number">01</span><span class="track"><i></i></span><span>06</span></div></div>
+<button class="scroll"><span class="mouse"></span><span id="hint">Scroll to explore</span></button>
+<div id="thumbs" role="group" aria-label="Choose a bouquet"></div>
+</footer></main>
+<div id="stops" aria-hidden="true"></div>
+<dialog aria-labelledby="dtitle"><button class="circle close" aria-label="Close"><svg><use href="#close"/></svg></button><section></section></dialog>
+<script src="bloom.js"></script><script src="app.js"></script>
+</body></html>
